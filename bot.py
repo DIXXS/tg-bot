@@ -1,4 +1,4 @@
-"""Точка входа в бота. Запуск: python bot.py."""
+"""Точка входа в бота. Запуск: python bot.py"""
 import logging
 
 from telegram.ext import Application, CallbackQueryHandler
