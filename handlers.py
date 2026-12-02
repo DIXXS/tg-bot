@@ -1,4 +1,4 @@
-"""Обработчики команд и кнопок Telegram-бота."""
+"""Обработчики команд и кнопок Telegram-бота"""
 import logging
 
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
