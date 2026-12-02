@@ -1,4 +1,4 @@
-"""Точка входа в бота. Запуск: python bot.py."""
+"""Точка входа в бота. Запуск: python bot.py"""
 import logging
 import sys
 
@@ -48,6 +48,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+<<<<<<< HEAD
     try:
         main()
     except RuntimeError as exc:
@@ -59,3 +60,6 @@ if __name__ == "__main__":
             "  3) снова запустите: python bot.py\n"
         )
         sys.exit(1)
+=======
+    main()
+>>>>>>> a1a1ed1fab2e2b143476e00b4cc449e3482b6ae2
