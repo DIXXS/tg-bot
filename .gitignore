@@ -1,0 +1,18 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Секреты
+.env
+
+# Базы данных
+*.db
+*.db-journal
+
+# IDE
+.vscode/
+.idea/
