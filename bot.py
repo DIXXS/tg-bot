@@ -1,7 +1,16 @@
 """Точка входа в бота. Запуск: python bot.py."""
 import logging
+import sys
 
-from telegram.ext import Application, CallbackQueryHandler
+try:
+    from telegram.ext import Application, CallbackQueryHandler
+except ModuleNotFoundError:
+    print(
+        "\n[!] Не установлены библиотеки Telegram.\n"
+        "Выполните в папке проекта:\n"
+        "  pip install -r requirements.txt\n"
+    )
+    sys.exit(1)
 
 import config
 from database import Database
@@ -39,4 +48,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except RuntimeError as exc:
+        print(
+            f"\n[!] {exc}\n"
+            "Чтобы запустить бота:\n"
+            "  1) создайте файл .env (скопируйте .env.example)\n"
+            "  2) впишите в него токен от @BotFather (BOT_TOKEN=...)\n"
+            "  3) снова запустите: python bot.py\n"
+        )
+        sys.exit(1)
